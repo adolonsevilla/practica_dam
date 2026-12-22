@@ -32,7 +32,7 @@ public class ColisionRectangulos extends JPanel implements KeyListener{
 		
 		if(rectanguloMovil.intersects(rectanguloFijo)) {
 			g.setColor(Color.BLACK);
-			g.drawString("COLISIÓN STRING", 150, 20);
+			g.drawString("SE HA PRODUCIDO UNA COLISION ENTRE RECTÁNGULOS", 150, 20);
 		}
 	}
 
