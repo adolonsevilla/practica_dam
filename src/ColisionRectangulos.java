@@ -25,9 +25,9 @@ public class ColisionRectangulos extends JPanel implements KeyListener{
 	protected void paintComponent(Graphics g) {
 		super.paintComponent(g);
 		
-		g.setColor(Color.BLUE);
+		g.setColor(Color.ORANGE);
 		g.fillRect(rectanguloFijo.x, rectanguloFijo.y, rectanguloFijo.width,rectanguloFijo.height);
-		g.setColor(Color.RED);
+		g.setColor(Color.GREEN);
 		g.fillRect(rectanguloMovil.x, rectanguloMovil.y, rectanguloMovil.width,rectanguloMovil.height);
 		
 		if(rectanguloMovil.intersects(rectanguloFijo)) {
